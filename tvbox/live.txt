@@ -1,6 +1,6 @@
 # TVBox 直播接口
 # 来源：https://526900.pages.dev/p/Sb3e96Z0 / https://tvbox.shenzjd.com/
-# 更新时间：2026-12-04 12:58:16（每天自动更新）
+# 更新时间：2026-12-05 06:02:22（每天自动更新）
 # 本次可用：105 个（两站合计 120 个，全死的没列进来）
 # 格式：名称,接口地址（直接粘贴到 TVBox 里用）
 
@@ -66,8 +66,8 @@ Kimentanm3线,https://ztha.top/TVBox/lib/iptv.m3u
 juli,https://files.catbox.moe/h3mb5a.txt
 Guovin1线,https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u
 裤佬斗鱼直播,https://douyu.445569.xyz/live.m3u
-很少,https://mpimg.cn/down.php/fa04b02ffac54ac877f5250d3d70e494.txt（未验证）
-没4K.php,https://mpimg.cn/text.php?hash=7265d70b6834cefbddb61bcc2d9c99db（未验证）
+很少,https://mpimg.cn/down.php/fa04b02ffac54ac877f5250d3d70e494.txt
+没4K.php,https://mpimg.cn/text.php?hash=7265d70b6834cefbddb61bcc2d9c99db
 斗鱼一起看2线,https://ztha.top/TVBox/lib/douyuyqk.m3u
 B站直播2线,https://ztha.top/TVBox/lib/bililive.m3u
 世界杯,https://ztha.top/TVBox/lib/fwc.m3u
@@ -108,4 +108,4 @@ iptv直播,https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/re
 探花,https://raw.githubusercontent.com/Ameria22/TV/refs/heads/main/data/01%E6%8E%A2%E8%8A%B1%E7%BA%A6%E7%82%AE_20260417_024507.m3u
 韩国Panda直播,https://jsnzkpg4.pages.dev/https://xiongmao.caonizuzong.indevs.in/all.m3u
 澜露TV,http://zoto.3d.tc/i/i/hulanlu.txt
-咪咕TV直播.php,https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA（未验证）
+咪咕TV直播.php,https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA
