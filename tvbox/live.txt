@@ -1,10 +1,9 @@
 # TVBox 直播接口
 # 来源：https://526900.pages.dev/p/Sb3e96Z0 / https://tvbox.shenzjd.com/
-# 更新时间：2026-12-07 06:16:50（每天自动更新）
-# 本次可用：104 个（两站合计 120 个，全死的没列进来）
+# 更新时间：2026-12-08 09:51:40（每天自动更新）
+# 本次可用：105 个（两站合计 120 个，全死的没列进来）
 # 格式：名称,接口地址（直接粘贴到 TVBox 里用）
 
-YanG1线,https://gh-proxy.org/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
 初秋语,https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt
 Yoursmile,https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt
 suxuang1线,https://gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
@@ -33,6 +32,7 @@ cluntop,https://clun.top/lib/iptv.m3u
 Tianmu,https://play.iptv365.org/香雅情/lives/Tianmu.txt
 新加坡梯子,http://xtvantsc.xyz/新加坡.m3u
 优选,https://gh-proxy.com/https:/raw.githubusercontent.com/zhoujck/config/main/ext/live.txt
+裤佬体育直播备,https://stymei.pages.dev/live.m3u
 薄荷直播,https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/bhmb.m3u
 欧美大片直播,http://xtvantsc.xyz/欧美2160.m3u
 4GTV怡淳酒店梯子台湾节点720p,http://xtvantsc.xyz/4gtv.txt
@@ -94,6 +94,7 @@ MV,https://ztha.top/TVBox/tv/MV.txt
 港奥台国际,http://tv123.vvvv.ee/tv.m3u
 裤佬虎牙直播,https://yahu.445569.xyz/live.m3u
 裤佬酷狗直播,https://kugou.445569.xyz/live.m3u
+YanG1线,https://gh-proxy.org/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
 范明明,https://live.fanmingming.cn/tv/m3u/ipv6.m3u
 综合直播1线.php,http://193.123.86.190:14888/TV/iptv.php
 综合直播3线,https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit
@@ -106,5 +107,5 @@ iptv直播,https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/re
 咪咕直播,http://139.224.44.53:1234
 探花,https://raw.githubusercontent.com/Ameria22/TV/refs/heads/main/data/01%E6%8E%A2%E8%8A%B1%E7%BA%A6%E7%82%AE_20260417_024507.m3u
 韩国Panda直播,https://jsnzkpg4.pages.dev/https://xiongmao.caonizuzong.indevs.in/all.m3u
-澜露TV,http://zoto.3d.tc/i/i/hulanlu.txt（未验证）
+澜露TV,http://zoto.3d.tc/i/i/hulanlu.txt
 咪咕TV直播.php,https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA
