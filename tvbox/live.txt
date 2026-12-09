@@ -1,6 +1,6 @@
 # TVBox 直播接口
 # 来源：https://526900.pages.dev/p/Sb3e96Z0 / https://tvbox.shenzjd.com/
-# 更新时间：2026-12-08 09:51:40（每天自动更新）
+# 更新时间：2026-12-09 09:42:40（每天自动更新）
 # 本次可用：105 个（两站合计 120 个，全死的没列进来）
 # 格式：名称,接口地址（直接粘贴到 TVBox 里用）
 
@@ -29,7 +29,6 @@ cluntop,https://clun.top/lib/iptv.m3u
 移动,https://gh-proxy.com/https:/raw.githubusercontent.com/zhoujck/config/main/ext/移动
 易发源有,https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt
 夜空1,https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt
-Tianmu,https://play.iptv365.org/香雅情/lives/Tianmu.txt
 新加坡梯子,http://xtvantsc.xyz/新加坡.m3u
 优选,https://gh-proxy.com/https:/raw.githubusercontent.com/zhoujck/config/main/ext/live.txt
 裤佬体育直播备,https://stymei.pages.dev/live.m3u
@@ -101,6 +100,7 @@ YanG1线,https://gh-proxy.org/https://raw.githubusercontent.com/YanG-1989/m3u/ma
 Guovin,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
 台湾台,https://epg.pw/test_channels_taiwan.m3u
 cluntoptest,https://clun.top/lib/iptv_test.m3u
+Tianmu,https://play.iptv365.org/香雅情/lives/Tianmu.txt
 国际TV,https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u
 黄蚂蚁先锋推流源,http://ge.html-5.me//ii/黄蚂蚁先锋推流源.txt
 iptv直播,https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt
